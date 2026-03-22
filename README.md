@@ -70,7 +70,7 @@ Deployment Streamlit Community Cloud:
 4. Set entry point ke `app.py`.
 
 Link prototype Streamlit:
-1. Prototype URL: belum dipublikasikan.
+1. Prototype URL: https://jaya-jaya-dropout.streamlit.app/
 
 ## Conclusion
 Hasil analisis menunjukkan pola yang cukup jelas: mahasiswa dengan performa akademik awal yang rendah dan kendala finansial cenderung memiliki risiko dropout lebih tinggi. Model klasifikasi yang digunakan memberikan performa baik pada data uji (akurasi 0.872 dan ROC-AUC 0.9219), sehingga layak dijadikan sistem peringatan dini. Bagi pihak kampus, dashboard membantu melihat kondisi ini tanpa perlu membaca data mentah satu per satu.
