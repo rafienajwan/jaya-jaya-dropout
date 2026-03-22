@@ -46,7 +46,7 @@ Catatan:
 2. Jika menggunakan Looker Studio/Tableau Public, tambahkan tautan publik dashboard pada bagian ini.
 
 Link dashboard publik:
-1. Dashboard URL: belum dipublikasikan (menggunakan screenshot lokal untuk dokumen submission).
+1. Dashboard URL: https://lookerstudio.google.com/reporting/55c47643-256e-4a84-84a4-6ffcf14b0c97
 
 ## Menjalankan Sistem Machine Learning
 Prototype machine learning dibangun dengan Streamlit pada file `app.py` dan memanfaatkan model `model/dropout_model.joblib`.
